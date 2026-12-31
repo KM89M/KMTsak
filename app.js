@@ -1,3 +1,4 @@
+"use strict";
 {
 const $=i=>document.getElementById(i), main=$('main'), sheet=$('sheet'), HOSTED=!!window.KM;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');

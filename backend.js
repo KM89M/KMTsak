@@ -1,3 +1,4 @@
+"use strict";
 // Connects the page to Firebase: sign-in, Firestore, EmailJS and downloads.
 {
 const C = window.KM_CONFIG || {}, E = C.emailjs || {};
